@@ -1692,6 +1692,7 @@ coating
 coats
 coax
 coaxing
+cob
 cobbler
 cobwebs
 cocaine
@@ -5010,6 +5011,8 @@ loan
 loans
 loath
 loathed
+lob
+lobs
 lobby
 lobster
 lobules
@@ -6010,6 +6013,8 @@ panic
 panics
 panoply
 pans
+pant
+pants
 panted
 panting
 pantry
@@ -6124,6 +6129,8 @@ peck
 pecked
 pedal
 peddler
+peel
+peels
 peeled
 peeling
 peep
@@ -6360,6 +6367,7 @@ ply
 plying
 pocket
 pockets
+pod
 poem
 poems
 poet
@@ -6475,6 +6483,7 @@ prayed
 prayer
 prayers
 praying
+pre
 preach
 precede
 precise
@@ -9953,3 +9962,6 @@ zinc
 zip
 zone
 zoology
+Frat
+hex
+walter
