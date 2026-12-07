@@ -1,2277 +1,2175 @@
 [
   {
-    "gotten_word": "BUD",
-    "target_word": "DIN",
+    "gotten_word": "RAW",
+    "target_word": "BAR",
     "word_length": 3,
     "steps": 3
   },
   {
-    "gotten_word": "BUT",
-    "target_word": "TAR",
+    "gotten_word": "AIR",
+    "target_word": "LOS",
     "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "CAB",
-    "target_word": "BUT",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "CAB",
-    "target_word": "WIT",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "COW",
-    "target_word": "RAT",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "CUT",
-    "target_word": "PEW",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "DAY",
-    "target_word": "DIG",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "DIN",
-    "target_word": "WAS",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "DIP",
-    "target_word": "PIT",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "FIR",
-    "target_word": "SAC",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "FOE",
-    "target_word": "RED",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "FUN",
-    "target_word": "EAT",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "GIN",
-    "target_word": "BUY",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "HIP",
-    "target_word": "RED",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "HUT",
-    "target_word": "RIM",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "JAY",
-    "target_word": "BEG",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "JOB",
-    "target_word": "PET",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "KIT",
-    "target_word": "PAD",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "MON",
-    "target_word": "HIP",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "NON",
-    "target_word": "BET",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "PEW",
-    "target_word": "PUB",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "PIN",
-    "target_word": "DAM",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "PIN",
-    "target_word": "MOP",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "PIT",
-    "target_word": "RAN",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "ROI",
-    "target_word": "FAT",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "SAC",
-    "target_word": "JAM",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "SUN",
-    "target_word": "ZIP",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "TAX",
-    "target_word": "BIG",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "VAN",
-    "target_word": "YOU",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "VON",
-    "target_word": "CUP",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "VOW",
-    "target_word": "SIN",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "WAS",
-    "target_word": "FIX",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "WAX",
-    "target_word": "TRY",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "WIG",
-    "target_word": "GAS",
-    "word_length": 3,
-    "steps": 3
-  },
-  {
-    "gotten_word": "AID",
-    "target_word": "YES",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "BAG",
-    "target_word": "LIP",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "BOX",
-    "target_word": "RUN",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "FAR",
-    "target_word": "DIP",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "FIT",
-    "target_word": "BOW",
-    "word_length": 3,
-    "steps": 4
+    "steps": 5
   },
   {
     "gotten_word": "FOR",
-    "target_word": "RAY",
+    "target_word": "GOD",
     "word_length": 3,
-    "steps": 4
+    "steps": 3
   },
   {
-    "gotten_word": "HEN",
-    "target_word": "CRY",
+    "gotten_word": "ELM",
+    "target_word": "MAT",
     "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "HUE",
-    "target_word": "PIG",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "JOY",
-    "target_word": "WIG",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "LAW",
-    "target_word": "SUN",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "LIT",
-    "target_word": "DAM",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "MAP",
-    "target_word": "LES",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "MAP",
-    "target_word": "ROD",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "MEN",
-    "target_word": "LAW",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "MOB",
-    "target_word": "DIG",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "NOW",
-    "target_word": "NAP",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "OLD",
-    "target_word": "ERA",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "OUT",
-    "target_word": "TIP",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "PAN",
-    "target_word": "SUB",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "PEG",
-    "target_word": "HOW",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "PIN",
-    "target_word": "VOW",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "POP",
-    "target_word": "LAW",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "RED",
-    "target_word": "JAW",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "RIM",
-    "target_word": "WAX",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "RUB",
-    "target_word": "BED",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "RUN",
-    "target_word": "FIT",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "SAD",
-    "target_word": "NON",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "SHE",
-    "target_word": "LED",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "SON",
-    "target_word": "DAM",
-    "word_length": 3,
-    "steps": 4
+    "steps": 5
   },
   {
     "gotten_word": "SUB",
-    "target_word": "WAR",
+    "target_word": "BUS",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "RYE",
+    "target_word": "SAW",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "OLD",
+    "target_word": "PRE",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "PEG",
+    "target_word": "LAP",
     "word_length": 3,
     "steps": 4
   },
   {
-    "gotten_word": "TAR",
-    "target_word": "ROD",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "VIA",
-    "target_word": "NON",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "VOW",
-    "target_word": "HAM",
-    "word_length": 3,
-    "steps": 4
-  },
-  {
-    "gotten_word": "AIM",
-    "target_word": "THY",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "AND",
-    "target_word": "SOW",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "ANY",
-    "target_word": "MAN",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "ARE",
-    "target_word": "PAD",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "ARM",
-    "target_word": "JAR",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "AYE",
-    "target_word": "MOB",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "AYE",
-    "target_word": "BAN",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "CAB",
-    "target_word": "TWO",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "EYE",
-    "target_word": "EGG",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "GAP",
-    "target_word": "AIM",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "GET",
-    "target_word": "FRO",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "HAD",
-    "target_word": "UNE",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "HEM",
-    "target_word": "INK",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "HID",
-    "target_word": "INN",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "JOB",
-    "target_word": "DES",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "LED",
-    "target_word": "EVE",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "LOT",
-    "target_word": "SLY",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "LUI",
-    "target_word": "FIT",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "MAP",
+    "gotten_word": "AME",
     "target_word": "ERA",
     "word_length": 3,
-    "steps": 5
+    "steps": 3
   },
   {
-    "gotten_word": "NAP",
-    "target_word": "EYE",
+    "gotten_word": "BEG",
+    "target_word": "DIE",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "ERR",
+    "target_word": "OUT",
     "word_length": 3,
     "steps": 5
   },
   {
-    "gotten_word": "OUR",
-    "target_word": "THY",
+    "gotten_word": "PEW",
+    "target_word": "BUS",
     "word_length": 3,
-    "steps": 5
+    "steps": 3
   },
   {
-    "gotten_word": "QUI",
-    "target_word": "TEN",
+    "gotten_word": "ORG",
+    "target_word": "AET",
     "word_length": 3,
-    "steps": 5
+    "steps": 4
   },
   {
-    "gotten_word": "REP",
-    "target_word": "QUE",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "SKY",
-    "target_word": "NUN",
-    "word_length": 3,
-    "steps": 5
-  },
-  {
-    "gotten_word": "SON",
+    "gotten_word": "SIP",
     "target_word": "APE",
     "word_length": 3,
     "steps": 5
   },
   {
-    "gotten_word": "THY",
-    "target_word": "GIG",
+    "gotten_word": "SET",
+    "target_word": "LAB",
     "word_length": 3,
-    "steps": 5
+    "steps": 4
   },
   {
-    "gotten_word": "TOO",
-    "target_word": "HAS",
+    "gotten_word": "KEY",
+    "target_word": "MAP",
     "word_length": 3,
-    "steps": 5
+    "steps": 4
   },
   {
-    "gotten_word": "USE",
-    "target_word": "AGE",
+    "gotten_word": "LET",
+    "target_word": "BOA",
     "word_length": 3,
-    "steps": 5
+    "steps": 4
   },
   {
-    "gotten_word": "VAN",
-    "target_word": "SEX",
+    "gotten_word": "FRO",
+    "target_word": "FIG",
     "word_length": 3,
-    "steps": 5
+    "steps": 3
   },
   {
-    "gotten_word": "VEX",
-    "target_word": "HAM",
+    "gotten_word": "TED",
+    "target_word": "NON",
     "word_length": 3,
-    "steps": 5
+    "steps": 3
   },
   {
-    "gotten_word": "YOU",
+    "gotten_word": "SEE",
     "target_word": "BOX",
     "word_length": 3,
-    "steps": 5
+    "steps": 4
   },
   {
-    "gotten_word": "YOU",
-    "target_word": "SAC",
+    "gotten_word": "HIM",
+    "target_word": "JUG",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "CUT",
+    "target_word": "BAH",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "THE",
+    "target_word": "PEN",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "BIT",
+    "target_word": "AIM",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "IRE",
+    "target_word": "TIN",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "HUG",
+    "target_word": "MAP",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "PIE",
+    "target_word": "GUN",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "TWY",
+    "target_word": "PON",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "SON",
+    "target_word": "LIE",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "ODD",
+    "target_word": "APE",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "ION",
+    "target_word": "MEN",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "OOH",
+    "target_word": "HEM",
     "word_length": 3,
     "steps": 5
   },
   {
-    "gotten_word": "ZIP",
-    "target_word": "FRO",
+    "gotten_word": "WAD",
+    "target_word": "ORB",
     "word_length": 3,
     "steps": 5
   },
   {
-    "gotten_word": "BAGS",
-    "target_word": "MERE",
+    "gotten_word": "POT",
+    "target_word": "HAM",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "PAL",
+    "target_word": "HON",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "SEW",
+    "target_word": "NOD",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "ANY",
+    "target_word": "DUE",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "ERA",
+    "target_word": "CAN",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "BAL",
+    "target_word": "LET",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "XIV",
+    "target_word": "WAX",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "IRE",
+    "target_word": "JOT",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "LIP",
+    "target_word": "ARC",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "WAR",
+    "target_word": "IRE",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "DAS",
+    "target_word": "BUG",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "HOW",
+    "target_word": "NUT",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "RUM",
+    "target_word": "DER",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "SET",
+    "target_word": "IRS",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "AYE",
+    "target_word": "SOW",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "RAN",
+    "target_word": "HUG",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "NUT",
+    "target_word": "DUE",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "DAS",
+    "target_word": "HUG",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "IRE",
+    "target_word": "VOT",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "RAW",
+    "target_word": "SIX",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "EGG",
+    "target_word": "RYE",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "HAT",
+    "target_word": "YET",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "ERB",
+    "target_word": "ART",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "TWO",
+    "target_word": "NAY",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "JET",
+    "target_word": "BIN",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "ATE",
+    "target_word": "HUT",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "OUT",
+    "target_word": "SAL",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "DYE",
+    "target_word": "ANN",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "MUG",
+    "target_word": "LAY",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "ZAT",
+    "target_word": "VIA",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "LOG",
+    "target_word": "GAG",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "FOE",
+    "target_word": "SIR",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "FAX",
+    "target_word": "TWO",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "ODE",
+    "target_word": "AIX",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "TAG",
+    "target_word": "NOD",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "LAD",
+    "target_word": "OUH",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "JEM",
+    "target_word": "SIN",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "EGG",
+    "target_word": "PRE",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "NEO",
+    "target_word": "RUB",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "BEE",
+    "target_word": "ICY",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "APE",
+    "target_word": "DON",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "CUP",
+    "target_word": "KEG",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "DAM",
+    "target_word": "BUS",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "PES",
+    "target_word": "BIG",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "ISO",
+    "target_word": "OWE",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "PES",
+    "target_word": "RAM",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "NOT",
+    "target_word": "BUS",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "OPT",
+    "target_word": "FUR",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "SAD",
+    "target_word": "PLY",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "SAL",
+    "target_word": "AFT",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "TAR",
+    "target_word": "KIT",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "TIE",
+    "target_word": "ICE",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "HIM",
+    "target_word": "ZAT",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "GEE",
+    "target_word": "VON",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "DAD",
+    "target_word": "MYO",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "ABE",
+    "target_word": "FOR",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "NAG",
+    "target_word": "TIT",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "NED",
+    "target_word": "WAN",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "XVI",
+    "target_word": "SEE",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "GEN",
+    "target_word": "AXE",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "NED",
+    "target_word": "FUR",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "DOT",
+    "target_word": "PES",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "INK",
+    "target_word": "SUM",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "DAN",
+    "target_word": "ERA",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "TIT",
+    "target_word": "DUC",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "AAH",
+    "target_word": "FOE",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "HAS",
+    "target_word": "ERR",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "AUNT",
+    "target_word": "NINE",
     "word_length": 4,
     "steps": 4
   },
   {
-    "gotten_word": "BALD",
-    "target_word": "WARS",
+    "gotten_word": "MOLD",
+    "target_word": "VENA",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "LEAD",
+    "target_word": "PULL",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "BORE",
+    "target_word": "AIME",
     "word_length": 4,
     "steps": 4
   },
   {
-    "gotten_word": "BALL",
-    "target_word": "COIN",
+    "gotten_word": "THEN",
+    "target_word": "LAIN",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "CHAT",
+    "target_word": "DOMO",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "SASH",
+    "target_word": "MALL",
     "word_length": 4,
     "steps": 4
   },
   {
-    "gotten_word": "BEAT",
+    "gotten_word": "SOUP",
+    "target_word": "DEAD",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "DEER",
+    "target_word": "BUST",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "RUNG",
+    "target_word": "BEAR",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "FACT",
+    "target_word": "LOGS",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "SOLO",
+    "target_word": "TUCK",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "VINE",
+    "target_word": "SEED",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "GAOL",
+    "target_word": "JOWL",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "FOUR",
+    "target_word": "SAND",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "PALS",
+    "target_word": "FOUR",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "NAVY",
+    "target_word": "HUTS",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "SLID",
+    "target_word": "BEAR",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "DEAD",
+    "target_word": "DART",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "GOLD",
+    "target_word": "PILL",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "MACK",
+    "target_word": "CARL",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "TROD",
+    "target_word": "DRAG",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "GREW",
+    "target_word": "STAY",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "GIST",
     "target_word": "POSE",
     "word_length": 4,
     "steps": 4
   },
   {
-    "gotten_word": "COLD",
-    "target_word": "BOOK",
+    "gotten_word": "BUST",
+    "target_word": "HITS",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "WHOM",
+    "target_word": "CHIN",
     "word_length": 4,
     "steps": 4
   },
   {
-    "gotten_word": "CORD",
-    "target_word": "MAPS",
+    "gotten_word": "GRAB",
+    "target_word": "WRIT",
     "word_length": 4,
     "steps": 4
   },
   {
-    "gotten_word": "CORE",
-    "target_word": "LIKE",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "DAYS",
-    "target_word": "DATA",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "EARS",
-    "target_word": "MODE",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "EARS",
-    "target_word": "BATH",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "HALF",
-    "target_word": "GAGE",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "HATS",
-    "target_word": "WIRE",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "HEEL",
-    "target_word": "HAND",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "HUTS",
-    "target_word": "ROWS",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "JOIN",
-    "target_word": "PORK",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "JUST",
-    "target_word": "DOVE",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "LAST",
-    "target_word": "MEAT",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "LOPE",
-    "target_word": "TENS",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "LOSE",
-    "target_word": "TOOK",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "MICE",
-    "target_word": "CAKE",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "MOOD",
-    "target_word": "ROOM",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "PILE",
-    "target_word": "JAWS",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "PINT",
-    "target_word": "HATE",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "RANG",
-    "target_word": "MALE",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "RIFT",
-    "target_word": "WILL",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "SOLD",
-    "target_word": "WOOL",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "SOLE",
-    "target_word": "POET",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "SOWN",
-    "target_word": "PAIN",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "TONS",
-    "target_word": "WINE",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "TUNE",
-    "target_word": "BOYS",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "WEAK",
-    "target_word": "LENT",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "WISP",
-    "target_word": "GASP",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "YOKE",
-    "target_word": "CANE",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "ZONE",
-    "target_word": "WANT",
-    "word_length": 4,
-    "steps": 4
-  },
-  {
-    "gotten_word": "BARE",
-    "target_word": "PITS",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "BEND",
-    "target_word": "MAIS",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "BONE",
-    "target_word": "OATS",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "BULL",
-    "target_word": "GOES",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "BURN",
-    "target_word": "TOIL",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "BURR",
-    "target_word": "LANE",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "BURY",
-    "target_word": "BOSS",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "FARE",
-    "target_word": "PONY",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "FEED",
-    "target_word": "HOWE",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "FITS",
-    "target_word": "RASH",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "FLAG",
-    "target_word": "GRIM",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "HILL",
-    "target_word": "FACE",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "HOPE",
-    "target_word": "TOOK",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "HUNG",
-    "target_word": "WEST",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "LASH",
-    "target_word": "MIND",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "LENS",
-    "target_word": "DEBS",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "LUNG",
-    "target_word": "ROSY",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "MARE",
-    "target_word": "WEPT",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "MICE",
-    "target_word": "HOWL",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "MOLE",
-    "target_word": "GOUT",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "PAIN",
-    "target_word": "RASH",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "PAYS",
-    "target_word": "DOES",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "POPE",
-    "target_word": "TOOK",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "ROOK",
-    "target_word": "MUCH",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "ROOT",
-    "target_word": "DUCT",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "SAYS",
-    "target_word": "JAIL",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "SEEM",
-    "target_word": "TIES",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "SINS",
-    "target_word": "MAPS",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "SOIL",
-    "target_word": "BEND",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "TEST",
-    "target_word": "VICE",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "VEIL",
-    "target_word": "JETS",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "VENT",
-    "target_word": "HUSH",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "WATT",
-    "target_word": "PINK",
-    "word_length": 4,
-    "steps": 5
-  },
-  {
-    "gotten_word": "AIMS",
-    "target_word": "BANG",
+    "gotten_word": "BAST",
+    "target_word": "ADDS",
     "word_length": 4,
     "steps": 6
   },
   {
-    "gotten_word": "BAGS",
-    "target_word": "SOFT",
-    "word_length": 4,
-    "steps": 6
-  },
-  {
-    "gotten_word": "BASS",
-    "target_word": "MOOD",
-    "word_length": 4,
-    "steps": 6
-  },
-  {
-    "gotten_word": "BEER",
-    "target_word": "RUNS",
-    "word_length": 4,
-    "steps": 6
-  },
-  {
-    "gotten_word": "BOLT",
-    "target_word": "GETS",
-    "word_length": 4,
-    "steps": 6
-  },
-  {
-    "gotten_word": "BUSY",
-    "target_word": "LAWS",
-    "word_length": 4,
-    "steps": 6
-  },
-  {
-    "gotten_word": "CHIN",
-    "target_word": "CALM",
-    "word_length": 4,
-    "steps": 6
-  },
-  {
-    "gotten_word": "EAST",
-    "target_word": "VOUS",
-    "word_length": 4,
-    "steps": 6
-  },
-  {
-    "gotten_word": "FAST",
-    "target_word": "DIES",
-    "word_length": 4,
-    "steps": 6
-  },
-  {
-    "gotten_word": "GEAR",
-    "target_word": "HOWE",
-    "word_length": 4,
-    "steps": 6
-  },
-  {
-    "gotten_word": "GOLD",
-    "target_word": "STEM",
-    "word_length": 4,
-    "steps": 6
-  },
-  {
-    "gotten_word": "HACK",
-    "target_word": "GUNS",
-    "word_length": 4,
-    "steps": 6
-  },
-  {
-    "gotten_word": "HALT",
-    "target_word": "TOUT",
-    "word_length": 4,
-    "steps": 6
-  },
-  {
-    "gotten_word": "HATE",
-    "target_word": "DEAL",
-    "word_length": 4,
-    "steps": 6
-  },
-  {
-    "gotten_word": "HIRE",
-    "target_word": "RIBS",
-    "word_length": 4,
-    "steps": 6
-  },
-  {
-    "gotten_word": "HUNT",
-    "target_word": "MUCH",
-    "word_length": 4,
-    "steps": 6
-  },
-  {
-    "gotten_word": "KEEN",
+    "gotten_word": "LORE",
     "target_word": "GOLD",
     "word_length": 4,
-    "steps": 6
+    "steps": 4
   },
   {
-    "gotten_word": "LETS",
-    "target_word": "DAMN",
+    "gotten_word": "SIZE",
+    "target_word": "ACHE",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "JAWS",
+    "target_word": "WERE",
     "word_length": 4,
     "steps": 6
   },
   {
-    "gotten_word": "LINK",
+    "gotten_word": "SANS",
+    "target_word": "SEPT",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "STAB",
+    "target_word": "FIAT",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "TIED",
+    "target_word": "CARS",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "RUBS",
+    "target_word": "BANK",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "RUBS",
+    "target_word": "PALL",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "FLEX",
+    "target_word": "SEND",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "COIL",
+    "target_word": "POEM",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "POOR",
+    "target_word": "BARN",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "PLOT",
+    "target_word": "JOBS",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "ROLE",
     "target_word": "MEAN",
     "word_length": 4,
     "steps": 6
   },
   {
-    "gotten_word": "LIPS",
-    "target_word": "LICE",
+    "gotten_word": "BOND",
+    "target_word": "GOAL",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "YEAS",
+    "target_word": "REIN",
     "word_length": 4,
     "steps": 6
   },
   {
-    "gotten_word": "MASK",
-    "target_word": "SOWN",
+    "gotten_word": "COLI",
+    "target_word": "TOOL",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "PASS",
+    "target_word": "LEAF",
     "word_length": 4,
     "steps": 6
   },
   {
-    "gotten_word": "MEAL",
-    "target_word": "COOK",
+    "gotten_word": "MAID",
+    "target_word": "POOR",
     "word_length": 4,
     "steps": 6
   },
   {
-    "gotten_word": "MEAT",
-    "target_word": "CAPE",
+    "gotten_word": "HEAD",
+    "target_word": "TOUR",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "FLEX",
+    "target_word": "BECK",
     "word_length": 4,
     "steps": 6
+  },
+  {
+    "gotten_word": "RARE",
+    "target_word": "FAUT",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "PITY",
+    "target_word": "VILE",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "JAWS",
+    "target_word": "BUCK",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "HEAP",
+    "target_word": "CUTS",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "CALM",
+    "target_word": "WANT",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "SWAY",
+    "target_word": "BLOW",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "BLUR",
+    "target_word": "LOOP",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "ANTS",
+    "target_word": "ALAS",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "GUST",
+    "target_word": "LIME",
+    "word_length": 4,
+    "steps": 5
   },
   {
     "gotten_word": "PEAK",
-    "target_word": "EYED",
+    "target_word": "DALE",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "SAIT",
+    "target_word": "PLOW",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "PARK",
+    "target_word": "SHIP",
     "word_length": 4,
     "steps": 6
+  },
+  {
+    "gotten_word": "BORY",
+    "target_word": "BOWL",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "NILE",
+    "target_word": "RODE",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "ORES",
+    "target_word": "THIN",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "RENT",
+    "target_word": "BETA",
+    "word_length": 4,
+    "steps": 5
   },
   {
     "gotten_word": "PLAY",
-    "target_word": "WENT",
+    "target_word": "VEST",
     "word_length": 4,
     "steps": 6
   },
   {
-    "gotten_word": "REST",
-    "target_word": "TOUR",
+    "gotten_word": "SAVE",
+    "target_word": "VILE",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "FLEW",
+    "target_word": "PROP",
     "word_length": 4,
     "steps": 6
   },
   {
-    "gotten_word": "RICE",
-    "target_word": "FURY",
+    "gotten_word": "GETS",
+    "target_word": "BEAR",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "TONS",
+    "target_word": "HART",
     "word_length": 4,
     "steps": 6
   },
   {
-    "gotten_word": "SITS",
-    "target_word": "EAST",
+    "gotten_word": "STEW",
+    "target_word": "BLOT",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "LICE",
+    "target_word": "TANK",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "BLUE",
+    "target_word": "CHIT",
     "word_length": 4,
     "steps": 6
   },
   {
-    "gotten_word": "SURE",
-    "target_word": "TEST",
+    "gotten_word": "SHAW",
+    "target_word": "KEPT",
     "word_length": 4,
     "steps": 6
   },
   {
-    "gotten_word": "WAIL",
-    "target_word": "NINE",
+    "gotten_word": "EARS",
+    "target_word": "DALE",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "SICK",
+    "target_word": "BOOK",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "FLAP",
+    "target_word": "REAR",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "BUMP",
+    "target_word": "LEAF",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "PATE",
+    "target_word": "FORK",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "TICK",
+    "target_word": "YORK",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "TONE",
+    "target_word": "JETS",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "BEND",
+    "target_word": "SHOP",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "CASH",
+    "target_word": "ROLE",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "ZERO",
+    "target_word": "BAGS",
     "word_length": 4,
     "steps": 6
   },
   {
-    "gotten_word": "WARE",
-    "target_word": "GRAM",
+    "gotten_word": "THAT",
+    "target_word": "SPED",
     "word_length": 4,
     "steps": 6
   },
   {
-    "gotten_word": "WERE",
-    "target_word": "LADY",
+    "gotten_word": "LIEU",
+    "target_word": "BEAR",
     "word_length": 4,
     "steps": 6
   },
   {
-    "gotten_word": "ZEAL",
-    "target_word": "SNAP",
+    "gotten_word": "FUCK",
+    "target_word": "TOSS",
     "word_length": 4,
     "steps": 6
   },
   {
-    "gotten_word": "BALLS",
-    "target_word": "SORES",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "BASIS",
-    "target_word": "BORED",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "BIRDS",
-    "target_word": "BEAMS",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "BLOCK",
-    "target_word": "FRANK",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "BRING",
-    "target_word": "FRANK",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "CLASS",
-    "target_word": "CRUST",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "FAILS",
-    "target_word": "TELLS",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "FIRED",
-    "target_word": "RAGED",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "GRIND",
-    "target_word": "BLEND",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "MALES",
-    "target_word": "LINEN",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "NOTES",
-    "target_word": "RIDES",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "PANES",
-    "target_word": "FINER",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "RACES",
-    "target_word": "DARED",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "REEDS",
-    "target_word": "BOATS",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "SHOWS",
-    "target_word": "SHIRT",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "SLIPS",
-    "target_word": "SHOWN",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "SNOWY",
-    "target_word": "SWORN",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "STOKE",
-    "target_word": "SCARF",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "STONY",
-    "target_word": "STARS",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "TAILS",
-    "target_word": "BELLS",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "TRIBE",
-    "target_word": "WHILE",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "WAGED",
-    "target_word": "HATED",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "WARTS",
-    "target_word": "EAGER",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "WHALE",
-    "target_word": "SHONE",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "WRITE",
-    "target_word": "WHOSE",
-    "word_length": 5,
-    "steps": 4
-  },
-  {
-    "gotten_word": "BLOWS",
-    "target_word": "GRAIN",
-    "word_length": 5,
+    "gotten_word": "LICK",
+    "target_word": "BELL",
+    "word_length": 4,
     "steps": 5
   },
   {
-    "gotten_word": "COATS",
-    "target_word": "READY",
-    "word_length": 5,
+    "gotten_word": "HOLD",
+    "target_word": "GILT",
+    "word_length": 4,
     "steps": 5
   },
   {
-    "gotten_word": "CORDS",
-    "target_word": "WAGER",
-    "word_length": 5,
+    "gotten_word": "DIET",
+    "target_word": "LOUD",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "WOOL",
+    "target_word": "HALT",
+    "word_length": 4,
     "steps": 5
   },
   {
-    "gotten_word": "DARES",
-    "target_word": "SINGS",
-    "word_length": 5,
+    "gotten_word": "RICH",
+    "target_word": "MERE",
+    "word_length": 4,
     "steps": 5
   },
   {
-    "gotten_word": "FINES",
-    "target_word": "SEEDS",
-    "word_length": 5,
+    "gotten_word": "CABS",
+    "target_word": "RAKE",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "RIDE",
+    "target_word": "SAIL",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "TEST",
+    "target_word": "LIFE",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "CAGE",
+    "target_word": "PEAK",
+    "word_length": 4,
     "steps": 5
   },
   {
-    "gotten_word": "FINES",
-    "target_word": "HOMES",
-    "word_length": 5,
+    "gotten_word": "GASH",
+    "target_word": "JETS",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "HOLD",
+    "target_word": "HAND",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "MATS",
+    "target_word": "TORE",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "HAST",
+    "target_word": "COWS",
+    "word_length": 4,
     "steps": 5
   },
   {
-    "gotten_word": "FORTH",
-    "target_word": "FINES",
-    "word_length": 5,
-    "steps": 5
+    "gotten_word": "JUNE",
+    "target_word": "MALT",
+    "word_length": 4,
+    "steps": 4
   },
   {
-    "gotten_word": "GAMES",
-    "target_word": "FORMS",
+    "gotten_word": "RAGED",
+    "target_word": "TUNED",
     "word_length": 5,
-    "steps": 5
+    "steps": 7
   },
   {
-    "gotten_word": "GATES",
-    "target_word": "LINED",
+    "gotten_word": "JUMPS",
+    "target_word": "LIMBO",
     "word_length": 5,
-    "steps": 5
+    "steps": 4
   },
   {
-    "gotten_word": "GULLY",
-    "target_word": "WALLS",
-    "word_length": 5,
-    "steps": 5
-  },
-  {
-    "gotten_word": "HEIRS",
-    "target_word": "DEEDS",
-    "word_length": 5,
-    "steps": 5
-  },
-  {
-    "gotten_word": "HIRED",
-    "target_word": "WALLS",
-    "word_length": 5,
-    "steps": 5
-  },
-  {
-    "gotten_word": "LAKES",
-    "target_word": "HASTE",
-    "word_length": 5,
-    "steps": 5
-  },
-  {
-    "gotten_word": "MINES",
-    "target_word": "TONES",
-    "word_length": 5,
-    "steps": 5
-  },
-  {
-    "gotten_word": "MINOR",
-    "target_word": "RINGS",
-    "word_length": 5,
-    "steps": 5
-  },
-  {
-    "gotten_word": "NAILS",
-    "target_word": "MILES",
-    "word_length": 5,
-    "steps": 5
-  },
-  {
-    "gotten_word": "PENCE",
-    "target_word": "SLAVE",
-    "word_length": 5,
-    "steps": 5
-  },
-  {
-    "gotten_word": "PINTS",
-    "target_word": "PAGES",
-    "word_length": 5,
-    "steps": 5
-  },
-  {
-    "gotten_word": "POLES",
-    "target_word": "LIKES",
-    "word_length": 5,
-    "steps": 5
-  },
-  {
-    "gotten_word": "SALTS",
-    "target_word": "FILLS",
-    "word_length": 5,
-    "steps": 5
-  },
-  {
-    "gotten_word": "SHOVE",
-    "target_word": "SCABS",
-    "word_length": 5,
-    "steps": 5
-  },
-  {
-    "gotten_word": "SMACK",
+    "gotten_word": "WHIPS",
     "target_word": "CLOAK",
     "word_length": 5,
-    "steps": 5
+    "steps": 7
   },
   {
-    "gotten_word": "TALKS",
-    "target_word": "WIRED",
+    "gotten_word": "JESTS",
+    "target_word": "HANDS",
     "word_length": 5,
-    "steps": 5
+    "steps": 6
   },
   {
-    "gotten_word": "TELLS",
-    "target_word": "WARTS",
-    "word_length": 5,
-    "steps": 5
-  },
-  {
-    "gotten_word": "WOODS",
-    "target_word": "TALES",
+    "gotten_word": "COULD",
+    "target_word": "COURT",
     "word_length": 5,
     "steps": 5
   },
   {
-    "gotten_word": "BAKER",
-    "target_word": "GIVES",
+    "gotten_word": "CHOSE",
+    "target_word": "SHOVE",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "CHAMP",
+    "target_word": "CREWS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "STAKE",
+    "target_word": "SUITE",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "HASTE",
+    "target_word": "ROSES",
     "word_length": 5,
     "steps": 6
   },
   {
-    "gotten_word": "BANDS",
-    "target_word": "BASES",
+    "gotten_word": "TEXTS",
+    "target_word": "LIFTS",
     "word_length": 5,
     "steps": 6
   },
   {
-    "gotten_word": "BRAND",
-    "target_word": "FROCK",
+    "gotten_word": "MAJOR",
+    "target_word": "WINGS",
     "word_length": 5,
     "steps": 6
   },
   {
-    "gotten_word": "BRAND",
-    "target_word": "TREAD",
+    "gotten_word": "WURST",
+    "target_word": "BUCKS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "GUIDE",
+    "target_word": "STOKE",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "SHAFT",
+    "target_word": "SNAKE",
     "word_length": 5,
     "steps": 6
   },
   {
-    "gotten_word": "COMES",
-    "target_word": "LEVEL",
+    "gotten_word": "BLEBS",
+    "target_word": "BOAST",
+    "word_length": 5,
+    "steps": 4
+  },
+  {
+    "gotten_word": "TUNES",
+    "target_word": "ROSES",
     "word_length": 5,
     "steps": 6
   },
   {
-    "gotten_word": "DEEDS",
-    "target_word": "KINGS",
+    "gotten_word": "HEARS",
+    "target_word": "LEAST",
     "word_length": 5,
-    "steps": 6
+    "steps": 4
   },
   {
-    "gotten_word": "FACES",
-    "target_word": "TOKEN",
+    "gotten_word": "ADDER",
+    "target_word": "RIVET",
     "word_length": 5,
-    "steps": 6
+    "steps": 7
   },
   {
-    "gotten_word": "FOLDS",
-    "target_word": "WALLS",
+    "gotten_word": "COOKS",
+    "target_word": "TENDS",
     "word_length": 5,
-    "steps": 6
+    "steps": 7
   },
   {
-    "gotten_word": "FUSED",
-    "target_word": "HATED",
+    "gotten_word": "GROWN",
+    "target_word": "PLOTS",
     "word_length": 5,
-    "steps": 6
+    "steps": 5
   },
   {
-    "gotten_word": "MATES",
-    "target_word": "RIDER",
+    "gotten_word": "RAVED",
+    "target_word": "CODES",
     "word_length": 5,
-    "steps": 6
+    "steps": 7
   },
   {
-    "gotten_word": "MIXED",
-    "target_word": "WATER",
-    "word_length": 5,
-    "steps": 6
-  },
-  {
-    "gotten_word": "PACED",
-    "target_word": "MOVED",
-    "word_length": 5,
-    "steps": 6
-  },
-  {
-    "gotten_word": "PIPES",
-    "target_word": "CARED",
-    "word_length": 5,
-    "steps": 6
-  },
-  {
-    "gotten_word": "POSTS",
-    "target_word": "TAXES",
-    "word_length": 5,
-    "steps": 6
-  },
-  {
-    "gotten_word": "RANKS",
-    "target_word": "GASES",
-    "word_length": 5,
-    "steps": 6
-  },
-  {
-    "gotten_word": "RATES",
-    "target_word": "SANDY",
-    "word_length": 5,
-    "steps": 6
-  },
-  {
-    "gotten_word": "RULER",
-    "target_word": "PARTS",
-    "word_length": 5,
-    "steps": 6
-  },
-  {
-    "gotten_word": "SANDS",
-    "target_word": "GAMES",
-    "word_length": 5,
-    "steps": 6
-  },
-  {
-    "gotten_word": "SWORD",
-    "target_word": "STILL",
-    "word_length": 5,
-    "steps": 6
-  },
-  {
-    "gotten_word": "TAKES",
-    "target_word": "COINS",
-    "word_length": 5,
-    "steps": 6
-  },
-  {
-    "gotten_word": "TAXED",
-    "target_word": "LIVID",
-    "word_length": 5,
-    "steps": 6
-  },
-  {
-    "gotten_word": "TEARS",
-    "target_word": "SHEDS",
-    "word_length": 5,
-    "steps": 6
-  },
-  {
-    "gotten_word": "WARDS",
-    "target_word": "FISTS",
-    "word_length": 5,
-    "steps": 6
-  },
-  {
-    "gotten_word": "WINGS",
-    "target_word": "PACKS",
-    "word_length": 5,
-    "steps": 6
-  },
-  {
-    "gotten_word": "WORKS",
-    "target_word": "RATES",
-    "word_length": 5,
-    "steps": 6
-  },
-  {
-    "gotten_word": "BONDS",
+    "gotten_word": "PRICK",
     "target_word": "JOINS",
     "word_length": 5,
     "steps": 7
   },
   {
-    "gotten_word": "BOOTS",
-    "target_word": "LINED",
+    "gotten_word": "CHEER",
+    "target_word": "SWEPT",
+    "word_length": 5,
+    "steps": 4
+  },
+  {
+    "gotten_word": "CURLY",
+    "target_word": "PARRY",
     "word_length": 5,
     "steps": 7
   },
   {
-    "gotten_word": "DAZED",
-    "target_word": "VOTES",
+    "gotten_word": "BEAMS",
+    "target_word": "SHOTS",
     "word_length": 5,
     "steps": 7
   },
   {
-    "gotten_word": "FILMS",
-    "target_word": "HURTS",
+    "gotten_word": "SWEAR",
+    "target_word": "STEAM",
     "word_length": 5,
     "steps": 7
   },
   {
-    "gotten_word": "HOARD",
-    "target_word": "BONES",
+    "gotten_word": "CURES",
+    "target_word": "DOLED",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "COILS",
+    "target_word": "POINT",
+    "word_length": 5,
+    "steps": 4
+  },
+  {
+    "gotten_word": "LAKES",
+    "target_word": "WRITE",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "MILLS",
+    "target_word": "FOLLY",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "WORST",
+    "target_word": "LOOSE",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "WHIMS",
+    "target_word": "SCOTS",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "STEAM",
+    "target_word": "SMELT",
     "word_length": 5,
     "steps": 7
+  },
+  {
+    "gotten_word": "TOUGH",
+    "target_word": "PERRY",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "GAINS",
+    "target_word": "BALES",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "DRUGS",
+    "target_word": "GROSS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "BANKS",
+    "target_word": "MEATS",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "LOINS",
+    "target_word": "FLAGS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "PLAIT",
+    "target_word": "GRATE",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "GOATS",
+    "target_word": "MINDS",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "CHARM",
+    "target_word": "SENSE",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "BEECH",
+    "target_word": "PLATT",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "SALLE",
+    "target_word": "HALLO",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "ROPES",
+    "target_word": "WINGS",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "FOOLS",
+    "target_word": "ROLES",
+    "word_length": 5,
+    "steps": 4
+  },
+  {
+    "gotten_word": "WAXEN",
+    "target_word": "CATER",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "PAVED",
+    "target_word": "WANTS",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "HEELS",
+    "target_word": "JEANS",
+    "word_length": 5,
+    "steps": 4
+  },
+  {
+    "gotten_word": "HEIRS",
+    "target_word": "KINGS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "VENAL",
+    "target_word": "METAL",
+    "word_length": 5,
+    "steps": 4
+  },
+  {
+    "gotten_word": "WORDY",
+    "target_word": "DEEDS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "SOULS",
+    "target_word": "WILLS",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "BARRE",
+    "target_word": "PORTS",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "GROVE",
+    "target_word": "BRUTE",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "SWABS",
+    "target_word": "SHAME",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "BEATS",
+    "target_word": "JELLY",
+    "word_length": 5,
+    "steps": 4
+  },
+  {
+    "gotten_word": "TASTE",
+    "target_word": "WIVES",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "QUITS",
+    "target_word": "SHOVE",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "SIZES",
+    "target_word": "NOSES",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "OATHS",
+    "target_word": "LITHE",
+    "word_length": 5,
+    "steps": 4
+  },
+  {
+    "gotten_word": "GRATE",
+    "target_word": "TRICK",
+    "word_length": 5,
+    "steps": 4
+  },
+  {
+    "gotten_word": "QUITS",
+    "target_word": "SMOTE",
+    "word_length": 5,
+    "steps": 4
+  },
+  {
+    "gotten_word": "SLINK",
+    "target_word": "SLICE",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "MOANS",
+    "target_word": "RANKS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "BOUTS",
+    "target_word": "LAKES",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "TRACK",
+    "target_word": "CLING",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "WEEKS",
+    "target_word": "HANDS",
+    "word_length": 5,
+    "steps": 5
   },
   {
     "gotten_word": "JOINT",
-    "target_word": "FILLS",
+    "target_word": "BRUNT",
     "word_length": 5,
     "steps": 7
   },
   {
-    "gotten_word": "LENDS",
-    "target_word": "NEVER",
+    "gotten_word": "LAMPS",
+    "target_word": "LUMBO",
+    "word_length": 5,
+    "steps": 4
+  },
+  {
+    "gotten_word": "LISTS",
+    "target_word": "BALLS",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "IRATE",
+    "target_word": "PLATT",
     "word_length": 5,
     "steps": 7
   },
   {
-    "gotten_word": "LIVED",
+    "gotten_word": "CODES",
     "target_word": "DOZED",
     "word_length": 5,
-    "steps": 7
+    "steps": 5
   },
   {
-    "gotten_word": "LIVES",
-    "target_word": "ARMED",
+    "gotten_word": "POLLS",
+    "target_word": "BOXED",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "NEWER",
+    "target_word": "FIXES",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "TOLLS",
+    "target_word": "READS",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "JOKES",
+    "target_word": "LIVES",
     "word_length": 5,
     "steps": 7
   },
   {
-    "gotten_word": "LOWER",
-    "target_word": "KINDS",
+    "gotten_word": "SPOTS",
+    "target_word": "STOUT",
     "word_length": 5,
-    "steps": 7
-  },
-  {
-    "gotten_word": "NODES",
-    "target_word": "SIZED",
-    "word_length": 5,
-    "steps": 7
-  },
-  {
-    "gotten_word": "PARTY",
-    "target_word": "HILLS",
-    "word_length": 5,
-    "steps": 7
-  },
-  {
-    "gotten_word": "SHOPS",
-    "target_word": "LOADS",
-    "word_length": 5,
-    "steps": 7
-  },
-  {
-    "gotten_word": "SLICE",
-    "target_word": "SHOOT",
-    "word_length": 5,
-    "steps": 7
-  },
-  {
-    "gotten_word": "STALE",
-    "target_word": "FLASK",
-    "word_length": 5,
-    "steps": 7
-  },
-  {
-    "gotten_word": "SWORE",
-    "target_word": "TRICK",
-    "word_length": 5,
-    "steps": 7
-  },
-  {
-    "gotten_word": "TAXED",
-    "target_word": "BOLTS",
-    "word_length": 5,
-    "steps": 7
-  },
-  {
-    "gotten_word": "TELLS",
-    "target_word": "HANDS",
-    "word_length": 5,
-    "steps": 7
-  },
-  {
-    "gotten_word": "TOKEN",
-    "target_word": "LORDS",
-    "word_length": 5,
-    "steps": 7
-  },
-  {
-    "gotten_word": "TURNS",
-    "target_word": "HANDY",
-    "word_length": 5,
-    "steps": 7
-  },
-  {
-    "gotten_word": "WAGED",
-    "target_word": "MISTY",
-    "word_length": 5,
-    "steps": 7
-  },
-  {
-    "gotten_word": "WAKED",
-    "target_word": "BEADS",
-    "word_length": 5,
-    "steps": 7
-  },
-  {
-    "gotten_word": "WANTS",
-    "target_word": "BEATS",
-    "word_length": 5,
-    "steps": 7
-  },
-  {
-    "gotten_word": "WARTY",
-    "target_word": "GAPED",
-    "word_length": 5,
-    "steps": 7
-  },
-  {
-    "gotten_word": "WHITE",
-    "target_word": "DROVE",
-    "word_length": 5,
-    "steps": 7
-  },
-  {
-    "gotten_word": "BALLET",
-    "target_word": "HAILED",
-    "word_length": 6,
     "steps": 4
   },
   {
-    "gotten_word": "BLAMED",
-    "target_word": "LOADED",
-    "word_length": 6,
+    "gotten_word": "KINGS",
+    "target_word": "PANGS",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "FLANK",
+    "target_word": "BRACE",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "SUITS",
+    "target_word": "SWOON",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "WARNS",
+    "target_word": "FUSED",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "RUSTY",
+    "target_word": "HUSKS",
+    "word_length": 5,
     "steps": 4
   },
   {
-    "gotten_word": "BLAZED",
-    "target_word": "FEARED",
-    "word_length": 6,
+    "gotten_word": "RAZED",
+    "target_word": "LACKS",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "SIZED",
+    "target_word": "WARNS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "DRAIN",
+    "target_word": "GRAPH",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "BRUCE",
+    "target_word": "GRAIN",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "SLANG",
+    "target_word": "SHAVE",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "LOVED",
+    "target_word": "HOMES",
+    "word_length": 5,
     "steps": 4
   },
   {
-    "gotten_word": "BULLET",
-    "target_word": "WALKED",
-    "word_length": 6,
+    "gotten_word": "FURRY",
+    "target_word": "FEARS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "LANES",
+    "target_word": "HATED",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "CRUST",
+    "target_word": "FLUSH",
+    "word_length": 5,
     "steps": 4
   },
   {
-    "gotten_word": "CEASED",
-    "target_word": "HELPED",
-    "word_length": 6,
+    "gotten_word": "BITCH",
+    "target_word": "HARSH",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "SCALD",
+    "target_word": "SHARP",
+    "word_length": 5,
     "steps": 4
   },
   {
-    "gotten_word": "DANCER",
-    "target_word": "HANGED",
-    "word_length": 6,
+    "gotten_word": "ROANS",
+    "target_word": "TINTS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "TRIES",
+    "target_word": "CHECK",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "FATES",
+    "target_word": "MELTS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "SHEET",
+    "target_word": "GREED",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "GLADE",
+    "target_word": "TRUCK",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "WASPS",
+    "target_word": "CARES",
+    "word_length": 5,
     "steps": 4
   },
   {
-    "gotten_word": "LASTED",
-    "target_word": "WISHES",
-    "word_length": 6,
-    "steps": 4
+    "gotten_word": "CHALE",
+    "target_word": "WANTS",
+    "word_length": 5,
+    "steps": 7
   },
   {
-    "gotten_word": "LINKED",
-    "target_word": "TICKET",
+    "gotten_word": "DIVINE",
+    "target_word": "MOWING",
     "word_length": 6,
-    "steps": 4
+    "steps": 5
+  },
+  {
+    "gotten_word": "SPADES",
+    "target_word": "READER",
+    "word_length": 6,
+    "steps": 7
   },
   {
     "gotten_word": "LOCKED",
-    "target_word": "PEAKED",
+    "target_word": "ROTTED",
     "word_length": 6,
     "steps": 4
   },
   {
-    "gotten_word": "LODGES",
-    "target_word": "LINGER",
+    "gotten_word": "FACING",
+    "target_word": "SHYING",
     "word_length": 6,
     "steps": 4
   },
   {
-    "gotten_word": "PEAKED",
-    "target_word": "JACKET",
+    "gotten_word": "LIPPED",
+    "target_word": "MAPPED",
     "word_length": 6,
     "steps": 4
   },
   {
-    "gotten_word": "PITTED",
-    "target_word": "WASTED",
+    "gotten_word": "SOURED",
+    "target_word": "BOOMED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "RELENT",
+    "target_word": "REVEAL",
     "word_length": 6,
     "steps": 4
   },
   {
-    "gotten_word": "RENDER",
-    "target_word": "HEAPED",
+    "gotten_word": "WARNED",
+    "target_word": "FORGET",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "POSTER",
+    "target_word": "GUTTED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "STONED",
+    "target_word": "LEANED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "LEVERS",
+    "target_word": "COVENT",
     "word_length": 6,
     "steps": 4
   },
   {
-    "gotten_word": "SHADED",
-    "target_word": "SEATED",
+    "gotten_word": "SHAPED",
+    "target_word": "STORMY",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "FELLER",
+    "target_word": "TUCKED",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "RACING",
+    "target_word": "BORING",
     "word_length": 6,
     "steps": 4
   },
   {
-    "gotten_word": "SHADES",
-    "target_word": "STORED",
+    "gotten_word": "SIGNED",
+    "target_word": "TICKET",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "MOCKED",
+    "target_word": "SINGED",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "PULSED",
+    "target_word": "HURLED",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "FIXING",
+    "target_word": "DIVIDE",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "FORCED",
+    "target_word": "WARMED",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "FISHED",
+    "target_word": "WRITER",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "GLAZED",
+    "target_word": "STAGES",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "BULLET",
+    "target_word": "SAILED",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "DRIVER",
+    "target_word": "PROBED",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "RIGGED",
+    "target_word": "MANGER",
     "word_length": 6,
     "steps": 4
   },
   {
-    "gotten_word": "SHOVEL",
-    "target_word": "STONED",
+    "gotten_word": "DISHES",
+    "target_word": "TASTED",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "KILLED",
+    "target_word": "HEALED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "GRAVEL",
+    "target_word": "WEAKEN",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "LODGED",
+    "target_word": "YONDER",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "STONES",
+    "target_word": "REARED",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "TRAILS",
+    "target_word": "DROVES",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "PINING",
+    "target_word": "MOVING",
     "word_length": 6,
     "steps": 4
   },
   {
-    "gotten_word": "SIGHED",
-    "target_word": "PENNED",
+    "gotten_word": "AIDING",
+    "target_word": "LIKING",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "HUNTED",
+    "target_word": "CELLED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "TOLLER",
+    "target_word": "BARREN",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "LACKED",
+    "target_word": "BOWLED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "SHAVED",
+    "target_word": "RAILED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "TRACED",
+    "target_word": "GROVER",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "DIVINE",
+    "target_word": "AILING",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "LEASES",
+    "target_word": "SCORED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "BARBER",
+    "target_word": "PICKET",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "GROVER",
+    "target_word": "SEARED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "RESENT",
+    "target_word": "REVEAL",
     "word_length": 6,
     "steps": 4
   },
   {
-    "gotten_word": "SPARKS",
-    "target_word": "SHAKEN",
+    "gotten_word": "SCARED",
+    "target_word": "STONER",
     "word_length": 6,
     "steps": 4
   },
   {
-    "gotten_word": "STARED",
-    "target_word": "STATUE",
+    "gotten_word": "LODGER",
+    "target_word": "WINNER",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "WITTED",
+    "target_word": "LUSTER",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "MUTTER",
+    "target_word": "PARTED",
     "word_length": 6,
     "steps": 4
+  },
+  {
+    "gotten_word": "TRAITS",
+    "target_word": "GRAVER",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "PLANES",
+    "target_word": "BRICKS",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "BANTER",
+    "target_word": "RANGED",
+    "word_length": 6,
+    "steps": 4
+  },
+  {
+    "gotten_word": "RAISED",
+    "target_word": "PATTER",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "COLDER",
+    "target_word": "BALKED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "DANCER",
+    "target_word": "RENTER",
+    "word_length": 6,
+    "steps": 4
+  },
+  {
+    "gotten_word": "HOOKED",
+    "target_word": "SUCKED",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "DINING",
+    "target_word": "RISING",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "GRAINS",
+    "target_word": "GRADES",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "TESTED",
+    "target_word": "BITTER",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "FLAMES",
+    "target_word": "LEASES",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "WASHED",
+    "target_word": "TILLER",
+    "word_length": 6,
+    "steps": 7
   },
   {
     "gotten_word": "STORES",
-    "target_word": "SHAPED",
+    "target_word": "SOURED",
     "word_length": 6,
     "steps": 4
-  },
-  {
-    "gotten_word": "STORES",
-    "target_word": "SHAVED",
-    "word_length": 6,
-    "steps": 4
-  },
-  {
-    "gotten_word": "TINTED",
-    "target_word": "POLLED",
-    "word_length": 6,
-    "steps": 4
-  },
-  {
-    "gotten_word": "WAGING",
-    "target_word": "PAYING",
-    "word_length": 6,
-    "steps": 4
-  },
-  {
-    "gotten_word": "WAILED",
-    "target_word": "BALLOT",
-    "word_length": 6,
-    "steps": 4
-  },
-  {
-    "gotten_word": "WALKED",
-    "target_word": "SMILED",
-    "word_length": 6,
-    "steps": 4
-  },
-  {
-    "gotten_word": "BOOMED",
-    "target_word": "BACKED",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "CALLED",
-    "target_word": "SMILES",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "CALLED",
-    "target_word": "TINTED",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "CORDED",
-    "target_word": "DOOMED",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "FLARED",
-    "target_word": "SCARED",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "HAILED",
-    "target_word": "VALLEY",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "LASTED",
-    "target_word": "WALKED",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "LITTER",
-    "target_word": "FASTEN",
-    "word_length": 6,
-    "steps": 5
   },
   {
     "gotten_word": "LONGED",
-    "target_word": "SINNED",
+    "target_word": "SINNER",
     "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "MARKET",
-    "target_word": "WALLED",
-    "word_length": 6,
-    "steps": 5
+    "steps": 4
   },
   {
     "gotten_word": "NEARER",
-    "target_word": "SPARED",
+    "target_word": "SHARES",
     "word_length": 6,
-    "steps": 5
+    "steps": 4
   },
   {
-    "gotten_word": "PLANTS",
-    "target_word": "TRACKS",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "ROUTED",
-    "target_word": "CHOKED",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "SHARED",
-    "target_word": "HEADED",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "SPACES",
-    "target_word": "SHOVEL",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "STORED",
-    "target_word": "STATUE",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "TALKED",
-    "target_word": "WAITER",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "TALLER",
-    "target_word": "BARRED",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "TRYING",
-    "target_word": "DURING",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "TUCKED",
-    "target_word": "MARKET",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "VOLLEY",
-    "target_word": "WALKED",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "WALLET",
-    "target_word": "PULLEY",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "WICKED",
-    "target_word": "ROOTED",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "WICKET",
-    "target_word": "HOOKED",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "WRITER",
-    "target_word": "TESTED",
-    "word_length": 6,
-    "steps": 5
-  },
-  {
-    "gotten_word": "BOILED",
-    "target_word": "KILLED",
+    "gotten_word": "WASHED",
+    "target_word": "MASTER",
     "word_length": 6,
     "steps": 6
-  },
-  {
-    "gotten_word": "COOLED",
-    "target_word": "WOODEN",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "CRACKS",
-    "target_word": "PROVES",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "CURVED",
-    "target_word": "PITIED",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "DRIVES",
-    "target_word": "TRACTS",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "DRONES",
-    "target_word": "PLOWED",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "EATING",
-    "target_word": "SEEING",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "FODDER",
-    "target_word": "MENDED",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "FRAMED",
-    "target_word": "LEANED",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "LEAPED",
-    "target_word": "SHAVED",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "LONGER",
-    "target_word": "HINTED",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "MARKED",
-    "target_word": "LOOMED",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "MARKET",
-    "target_word": "POCKET",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "OOZING",
-    "target_word": "WAVING",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "PENNED",
-    "target_word": "LONGER",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "PROVES",
-    "target_word": "SLOWER",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "SAILED",
-    "target_word": "PULLEY",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "SHAVEN",
-    "target_word": "REAPED",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "SPRANG",
-    "target_word": "WAGING",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "STATED",
-    "target_word": "SAILED",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "TINTED",
-    "target_word": "FAILED",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "TUCKED",
-    "target_word": "WORKED",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "WAILED",
-    "target_word": "FISHES",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "WASTED",
-    "target_word": "LITTER",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "WORKED",
-    "target_word": "PACKET",
-    "word_length": 6,
-    "steps": 6
-  },
-  {
-    "gotten_word": "BARRED",
-    "target_word": "WANTED",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "BEAVER",
-    "target_word": "TRAITS",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "BRAVED",
-    "target_word": "ROARED",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "CRACKS",
-    "target_word": "PROVED",
-    "word_length": 6,
-    "steps": 7
   },
   {
     "gotten_word": "DOZING",
@@ -2280,610 +2178,322 @@
     "steps": 7
   },
   {
-    "gotten_word": "DUCKED",
+    "gotten_word": "BRACED",
+    "target_word": "PROBED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "BEARER",
+    "target_word": "REAPED",
+    "word_length": 6,
+    "steps": 4
+  },
+  {
+    "gotten_word": "WARNED",
+    "target_word": "FORGER",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "BALKED",
+    "target_word": "SOURED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "EARNED",
+    "target_word": "FORMER",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "LOOMED",
     "target_word": "HAILED",
     "word_length": 6,
     "steps": 7
   },
   {
-    "gotten_word": "FLOWER",
-    "target_word": "PROVED",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "FLOWER",
-    "target_word": "GRADES",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "HAILED",
-    "target_word": "HOOKER",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "HEAPED",
-    "target_word": "HINDER",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "HELPED",
-    "target_word": "RAISED",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "PICKET",
-    "target_word": "WORDED",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "READER",
-    "target_word": "STATUS",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "READER",
-    "target_word": "FLAKES",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "RESTED",
-    "target_word": "HEAVED",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "ROUTED",
-    "target_word": "SOCKET",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "ROUTES",
-    "target_word": "WICKED",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "SAILED",
-    "target_word": "DISHES",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "SENSES",
-    "target_word": "SEATED",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "SINNER",
-    "target_word": "MENDED",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "TESTED",
-    "target_word": "HINDER",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "TICKET",
-    "target_word": "TALLER",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "WALKED",
-    "target_word": "POURED",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "WASTED",
-    "target_word": "HELPED",
-    "word_length": 6,
-    "steps": 7
-  },
-  {
-    "gotten_word": "YELLED",
+    "gotten_word": "CELLED",
     "target_word": "ROCKED",
     "word_length": 6,
     "steps": 7
   },
   {
-    "gotten_word": "BEATING",
-    "target_word": "FLARING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "CONVERT",
-    "target_word": "CONTEXT",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "DRAINED",
-    "target_word": "TRAILER",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "FORMING",
-    "target_word": "WARNING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "GAINING",
-    "target_word": "RUNNING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "HELPING",
-    "target_word": "TEARING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "HITTING",
-    "target_word": "LETTING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "LENDING",
-    "target_word": "WEAVING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "LINKING",
-    "target_word": "MOCKING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "LISTING",
-    "target_word": "WASHING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "MATTERS",
-    "target_word": "MYSTERY",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "MEANING",
-    "target_word": "HEADING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "PANTING",
-    "target_word": "WASHING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "READING",
-    "target_word": "BENDING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "ROARING",
-    "target_word": "BEATING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "ROARING",
-    "target_word": "HEADING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "SETTING",
-    "target_word": "HEALING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "STAYING",
-    "target_word": "BEATING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "TELLING",
-    "target_word": "GALLING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "TUCKING",
-    "target_word": "BARKING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "WAILING",
-    "target_word": "PANTING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "WARMING",
-    "target_word": "FORCING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "WEARING",
-    "target_word": "LEANING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "WINDING",
-    "target_word": "BEDDING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "YELLING",
-    "target_word": "SEATING",
-    "word_length": 7,
-    "steps": 3
-  },
-  {
-    "gotten_word": "BARRING",
-    "target_word": "PICKING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "BENDING",
-    "target_word": "HANGING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "CHAPTER",
-    "target_word": "CHARRED",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "CLAPPED",
-    "target_word": "CLAUSES",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "CLAUSES",
-    "target_word": "FLASHED",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "COSTING",
-    "target_word": "DARLING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "FALLING",
-    "target_word": "WRITING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "FARMING",
-    "target_word": "BARKING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "FORMING",
-    "target_word": "BEAMING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "GALLING",
-    "target_word": "WAITING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "GLARING",
-    "target_word": "BEATING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "GLASSES",
-    "target_word": "FLASHED",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "LENDING",
-    "target_word": "SEATING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "MARKING",
-    "target_word": "TALKING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "PARTING",
-    "target_word": "WRITING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "SELLING",
-    "target_word": "READING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "SETTING",
-    "target_word": "YELLING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "SITTING",
-    "target_word": "BEARING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "SITTING",
-    "target_word": "BEAMING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "SLAPPED",
-    "target_word": "SLASHED",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "STATING",
-    "target_word": "LEAPING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "TEARING",
-    "target_word": "LENDING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "TENDING",
-    "target_word": "MEANING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "TUCKING",
-    "target_word": "MOCKING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "WINKING",
-    "target_word": "PACKING",
-    "word_length": 7,
-    "steps": 4
-  },
-  {
-    "gotten_word": "BLAMING",
-    "target_word": "STARING",
-    "word_length": 7,
+    "gotten_word": "WARMED",
+    "target_word": "FORGED",
+    "word_length": 6,
     "steps": 5
   },
   {
-    "gotten_word": "BRUSHED",
-    "target_word": "CLAPPED",
-    "word_length": 7,
+    "gotten_word": "LOCKET",
+    "target_word": "WOODEN",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "FASTER",
+    "target_word": "DASHED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "HEEDED",
+    "target_word": "NEARED",
+    "word_length": 6,
     "steps": 5
   },
   {
-    "gotten_word": "CHOKING",
-    "target_word": "PULLING",
-    "word_length": 7,
+    "gotten_word": "POLLED",
+    "target_word": "CURLED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "WEIGHT",
+    "target_word": "SLIGHT",
+    "word_length": 6,
+    "steps": 4
+  },
+  {
+    "gotten_word": "SLEEPS",
+    "target_word": "SWEARS",
+    "word_length": 6,
+    "steps": 4
+  },
+  {
+    "gotten_word": "WELDED",
+    "target_word": "VOLLEY",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "BANNER",
+    "target_word": "TESTED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "TRICKS",
+    "target_word": "FLANKS",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "WALKED",
+    "target_word": "WINCED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "PLANES",
+    "target_word": "BLAMED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "STONED",
+    "target_word": "FLOWED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "ROARED",
+    "target_word": "GOADED",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "PLOWED",
+    "target_word": "GROCER",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "WOODEN",
+    "target_word": "BOOMED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "SMILED",
+    "target_word": "GALLED",
+    "word_length": 6,
+    "steps": 4
+  },
+  {
+    "gotten_word": "HAILED",
+    "target_word": "SEATED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "LATTER",
+    "target_word": "CURVES",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "BRACED",
+    "target_word": "DRAINS",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "SUCKED",
+    "target_word": "TILLER",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "STATED",
+    "target_word": "RENDER",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "CARTED",
+    "target_word": "PULSES",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "WEAVER",
+    "target_word": "BEADED",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "TOLLED",
+    "target_word": "LASTED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "LISTER",
+    "target_word": "PATTED",
+    "word_length": 6,
+    "steps": 4
+  },
+  {
+    "gotten_word": "LEASED",
+    "target_word": "SCARED",
+    "word_length": 6,
     "steps": 5
   },
   {
-    "gotten_word": "CLAUSES",
-    "target_word": "SLAPPED",
-    "word_length": 7,
-    "steps": 5
+    "gotten_word": "WELLED",
+    "target_word": "LISTER",
+    "word_length": 6,
+    "steps": 7
   },
   {
-    "gotten_word": "DARLING",
-    "target_word": "LISTING",
-    "word_length": 7,
-    "steps": 5
+    "gotten_word": "FIRING",
+    "target_word": "LOVING",
+    "word_length": 6,
+    "steps": 6
   },
   {
-    "gotten_word": "FALLING",
-    "target_word": "HEARING",
-    "word_length": 7,
-    "steps": 5
+    "gotten_word": "NEARED",
+    "target_word": "HAILED",
+    "word_length": 6,
+    "steps": 7
   },
   {
-    "gotten_word": "FEEDING",
-    "target_word": "HELPING",
+    "gotten_word": "RELAXES",
+    "target_word": "DEBATES",
     "word_length": 7,
-    "steps": 5
+    "steps": 3
   },
   {
-    "gotten_word": "FILLING",
-    "target_word": "GAINING",
-    "word_length": 7,
-    "steps": 5
-  },
-  {
-    "gotten_word": "FINDING",
-    "target_word": "LEAKING",
-    "word_length": 7,
-    "steps": 5
-  },
-  {
-    "gotten_word": "GROWING",
-    "target_word": "SHAVING",
-    "word_length": 7,
-    "steps": 5
-  },
-  {
-    "gotten_word": "HEARING",
-    "target_word": "PITTING",
-    "word_length": 7,
-    "steps": 5
-  },
-  {
-    "gotten_word": "HEAVING",
+    "gotten_word": "HEAPING",
     "target_word": "TILLING",
     "word_length": 7,
     "steps": 5
   },
   {
+    "gotten_word": "CHATTEL",
+    "target_word": "FLATTER",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "FROWNED",
+    "target_word": "CROWDER",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "LOOTING",
+    "target_word": "CHOKING",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "LINKING",
+    "target_word": "BARKING",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "FASTING",
+    "target_word": "PITTING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "HANDING",
+    "target_word": "TEASING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
     "gotten_word": "HITTING",
-    "target_word": "CURLING",
-    "word_length": 7,
-    "steps": 5
-  },
-  {
-    "gotten_word": "KILLING",
-    "target_word": "TOILING",
-    "word_length": 7,
-    "steps": 5
-  },
-  {
-    "gotten_word": "LETTING",
-    "target_word": "CASTING",
-    "word_length": 7,
-    "steps": 5
-  },
-  {
-    "gotten_word": "MOANING",
-    "target_word": "LANDING",
-    "word_length": 7,
-    "steps": 5
-  },
-  {
-    "gotten_word": "NURSING",
-    "target_word": "CASTING",
-    "word_length": 7,
-    "steps": 5
-  },
-  {
-    "gotten_word": "PATTING",
-    "target_word": "DASHING",
-    "word_length": 7,
-    "steps": 5
-  },
-  {
-    "gotten_word": "PEEPING",
-    "target_word": "FAILING",
-    "word_length": 7,
-    "steps": 5
-  },
-  {
-    "gotten_word": "SWAYING",
-    "target_word": "LETTING",
-    "word_length": 7,
-    "steps": 5
-  },
-  {
-    "gotten_word": "TELLING",
-    "target_word": "SMILING",
-    "word_length": 7,
-    "steps": 5
-  },
-  {
-    "gotten_word": "TUCKING",
-    "target_word": "CARTING",
-    "word_length": 7,
-    "steps": 5
-  },
-  {
-    "gotten_word": "WAILING",
-    "target_word": "PUTTING",
-    "word_length": 7,
-    "steps": 5
-  },
-  {
-    "gotten_word": "WEAVING",
-    "target_word": "GETTING",
-    "word_length": 7,
-    "steps": 5
-  },
-  {
-    "gotten_word": "WILLING",
-    "target_word": "HEAVING",
-    "word_length": 7,
-    "steps": 5
-  },
-  {
-    "gotten_word": "BLAZING",
-    "target_word": "LEAVING",
+    "target_word": "LEAPING",
     "word_length": 7,
     "steps": 6
   },
   {
-    "gotten_word": "BLAZING",
-    "target_word": "HELPING",
+    "gotten_word": "HELPING",
+    "target_word": "WALKING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "SHATTER",
+    "target_word": "FLUTTER",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "CHATTED",
+    "target_word": "CHARMER",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "PLOTTED",
+    "target_word": "CLOTHES",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "STATING",
+    "target_word": "PEELING",
     "word_length": 7,
     "steps": 6
   },
   {
-    "gotten_word": "COOLING",
-    "target_word": "WASTING",
+    "gotten_word": "WINGING",
+    "target_word": "LEASING",
     "word_length": 7,
     "steps": 6
   },
   {
-    "gotten_word": "CURLING",
-    "target_word": "MARKING",
+    "gotten_word": "BANGING",
+    "target_word": "WINGING",
     "word_length": 7,
-    "steps": 6
-  },
-  {
-    "gotten_word": "CURLING",
-    "target_word": "SITTING",
-    "word_length": 7,
-    "steps": 6
-  },
-  {
-    "gotten_word": "CUTTING",
-    "target_word": "PICKING",
-    "word_length": 7,
-    "steps": 6
+    "steps": 3
   },
   {
     "gotten_word": "FINDING",
@@ -2892,111 +2502,2001 @@
     "steps": 6
   },
   {
-    "gotten_word": "GLOWING",
-    "target_word": "STARING",
+    "gotten_word": "TEARING",
+    "target_word": "MOANING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "LODGING",
+    "target_word": "HANGING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "REBATES",
+    "target_word": "RELAXED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "LEADERS",
+    "target_word": "CENTERS",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "FLICKED",
+    "target_word": "PLUCKED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "CONSENT",
+    "target_word": "CONCERN",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "FEELING",
+    "target_word": "CEASING",
     "word_length": 7,
     "steps": 6
   },
   {
-    "gotten_word": "HEARING",
-    "target_word": "WINDING",
+    "gotten_word": "HINTING",
+    "target_word": "HEALING",
     "word_length": 7,
     "steps": 6
   },
   {
-    "gotten_word": "LEAKING",
-    "target_word": "GLARING",
+    "gotten_word": "THEREOF",
+    "target_word": "WHEREIN",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "CLEARED",
+    "target_word": "GLEAMED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "KEEPING",
+    "target_word": "TELLING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "DRAFTED",
+    "target_word": "GRUNTED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "BACKING",
+    "target_word": "DIGGING",
     "word_length": 7,
     "steps": 6
   },
   {
-    "gotten_word": "NURSING",
+    "gotten_word": "SITTING",
+    "target_word": "SELLING",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "HEAVING",
+    "target_word": "TEASING",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "BRUSHES",
+    "target_word": "CLASSED",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "COOLING",
+    "target_word": "CARPING",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "CLICKED",
+    "target_word": "CHECKED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "HURLING",
     "target_word": "PANTING",
     "word_length": 7,
     "steps": 6
   },
   {
-    "gotten_word": "PUTTING",
-    "target_word": "CURSING",
+    "gotten_word": "REVISED",
+    "target_word": "DEVICES",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "LUNCHED",
+    "target_word": "PITCHER",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "CARRIES",
+    "target_word": "HURRIED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "CHANGED",
+    "target_word": "CLATTER",
     "word_length": 7,
     "steps": 6
   },
   {
-    "gotten_word": "PUTTING",
-    "target_word": "READING",
+    "gotten_word": "WASTING",
+    "target_word": "RACKING",
     "word_length": 7,
     "steps": 6
   },
   {
-    "gotten_word": "RAILING",
-    "target_word": "LOOKING",
+    "gotten_word": "BRUSHED",
+    "target_word": "SLASHED",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "CUTTING",
+    "target_word": "BACKING",
     "word_length": 7,
     "steps": 6
   },
   {
-    "gotten_word": "ROCKING",
-    "target_word": "BINDING",
+    "gotten_word": "STEPPED",
+    "target_word": "SWOOPED",
     "word_length": 7,
-    "steps": 6
+    "steps": 3
   },
   {
-    "gotten_word": "SCATTER",
-    "target_word": "CHARGED",
+    "gotten_word": "TOUCHES",
+    "target_word": "COUGHED",
     "word_length": 7,
-    "steps": 6
+    "steps": 3
   },
   {
-    "gotten_word": "SEATING",
-    "target_word": "BEDDING",
+    "gotten_word": "SHOWING",
+    "target_word": "CHASING",
     "word_length": 7,
-    "steps": 6
+    "steps": 5
   },
   {
-    "gotten_word": "SELLING",
-    "target_word": "BLAZING",
+    "gotten_word": "RAISING",
+    "target_word": "CUNNING",
     "word_length": 7,
-    "steps": 6
+    "steps": 4
   },
   {
-    "gotten_word": "SHADING",
-    "target_word": "HEADING",
+    "gotten_word": "THEREIN",
+    "target_word": "WHEREOF",
     "word_length": 7,
-    "steps": 6
+    "steps": 3
   },
   {
-    "gotten_word": "SHAPING",
-    "target_word": "LEAPING",
-    "word_length": 7,
-    "steps": 6
-  },
-  {
-    "gotten_word": "SHOVING",
-    "target_word": "WEARING",
-    "word_length": 7,
-    "steps": 6
-  },
-  {
-    "gotten_word": "SWAYING",
-    "target_word": "PUTTING",
-    "word_length": 7,
-    "steps": 6
-  },
-  {
-    "gotten_word": "TELLING",
-    "target_word": "LEANING",
+    "gotten_word": "LASTING",
+    "target_word": "GETTING",
     "word_length": 7,
     "steps": 6
   },
   {
     "gotten_word": "WAILING",
-    "target_word": "PEERING",
+    "target_word": "COILING",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "CLEANER",
+    "target_word": "GLEAMED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "WARMING",
+    "target_word": "FLAMING",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "CHARMER",
+    "target_word": "CHANGED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "FORMING",
+    "target_word": "GLARING",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "CHANGES",
+    "target_word": "CHARMED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "POCKETS",
+    "target_word": "RICKETY",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "RENTING",
+    "target_word": "WADDING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "FLOATED",
+    "target_word": "CLOTHED",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "HUNCHED",
+    "target_word": "HATCHET",
     "word_length": 7,
     "steps": 6
   },
   {
-    "gotten_word": "WEDDING",
-    "target_word": "HEARING",
+    "gotten_word": "REBATES",
+    "target_word": "BELATED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "FLOWING",
+    "target_word": "SHAKING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "WARMING",
+    "target_word": "TICKING",
     "word_length": 7,
     "steps": 6
+  },
+  {
+    "gotten_word": "EXCITED",
+    "target_word": "EXCUSES",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "SNORING",
+    "target_word": "SOAKING",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "WINNING",
+    "target_word": "TENDING",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "CUNNING",
+    "target_word": "RAINING",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "CANNING",
+    "target_word": "REINING",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "LEADING",
+    "target_word": "SINKING",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "STROKES",
+    "target_word": "STRIPED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "CONVERT",
+    "target_word": "CONTEST",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "LASHING",
+    "target_word": "WILLING",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "PLANTED",
+    "target_word": "PLAINER",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "SCORING",
+    "target_word": "WETTING",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "RUINING",
+    "target_word": "CASTING",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "CHARMED",
+    "target_word": "CHATTER",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "TORCHES",
+    "target_word": "DOUCHED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "BEATING",
+    "target_word": "ROARING",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "FLECKED",
+    "target_word": "CLUCKED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "TACKING",
+    "target_word": "LINKING",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "RENTING",
+    "target_word": "RANGING",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "WROUGHT",
+    "target_word": "FRAUGHT",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "TENDING",
+    "target_word": "SINGING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "WEDDING",
+    "target_word": "SINGING",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "RENTING",
+    "target_word": "HANGING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "CLIPPED",
+    "target_word": "SKIPPER",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "LOCKING",
+    "target_word": "PULLING",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "RUNNING",
+    "target_word": "SAILING",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "PLANNED",
+    "target_word": "PLANTAR",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "CHUCKED",
+    "target_word": "BLOCKED",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "LIMPING",
+    "target_word": "LASHING",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "SHAKING",
+    "target_word": "SHOWING",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "SMASHED",
+    "target_word": "CLIPPED",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "POPPING",
+    "target_word": "TAPPING",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "SHAVING",
+    "target_word": "BEAMING",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "WALKING",
+    "target_word": "BAGGING",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "SAILING",
+    "target_word": "HEEDING",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "RAINING",
+    "target_word": "TACKING",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "FAILING",
+    "target_word": "COALING",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "SPARING",
+    "target_word": "BEARING",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "IMPOSES",
+    "target_word": "IMPARTS",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "JEW",
+    "target_word": "OUT",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "DRY",
+    "target_word": "LIE",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "DID",
+    "target_word": "GOD",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "FED",
+    "target_word": "SAT",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "TEN",
+    "target_word": "NEY",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "FEE",
+    "target_word": "WHO",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "ISA",
+    "target_word": "APE",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "SAM",
+    "target_word": "PUS",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "BED",
+    "target_word": "POP",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "MIX",
+    "target_word": "NIP",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "KID",
+    "target_word": "XVI",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "PLY",
+    "target_word": "LIE",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "EAT",
+    "target_word": "RID",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "VON",
+    "target_word": "JAR",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "WRY",
+    "target_word": "MIO",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "DYE",
+    "target_word": "HUR",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "LOT",
+    "target_word": "YEA",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "WET",
+    "target_word": "AIX",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "HID",
+    "target_word": "RAM",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "SIP",
+    "target_word": "TWY",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "RYE",
+    "target_word": "JEW",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "BAY",
+    "target_word": "AIR",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "GUT",
+    "target_word": "JAR",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "ANN",
+    "target_word": "ICE",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "ORD",
+    "target_word": "ERA",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "KIT",
+    "target_word": "LAD",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "HUR",
+    "target_word": "ZIP",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "BAN",
+    "target_word": "ROB",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "NIP",
+    "target_word": "HOW",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "PIG",
+    "target_word": "LOS",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "ARC",
+    "target_word": "RUG",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "CAN",
+    "target_word": "BIT",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "SIP",
+    "target_word": "TAX",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "TAG",
+    "target_word": "RYE",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "PER",
+    "target_word": "DAY",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "NAP",
+    "target_word": "XIV",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "DEW",
+    "target_word": "WIN",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "BOW",
+    "target_word": "YON",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "DEN",
+    "target_word": "LAP",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "SAM",
+    "target_word": "PES",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "BAN",
+    "target_word": "LOW",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "RAG",
+    "target_word": "TUB",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "COT",
+    "target_word": "SEW",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "POT",
+    "target_word": "SIX",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "IRS",
+    "target_word": "TIS",
+    "word_length": 3,
+    "steps": 5
+  },
+  {
+    "gotten_word": "CAT",
+    "target_word": "RIO",
+    "word_length": 3,
+    "steps": 4
+  },
+  {
+    "gotten_word": "JIM",
+    "target_word": "SAT",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "TOO",
+    "target_word": "MOT",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "RAW",
+    "target_word": "GIG",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "LEG",
+    "target_word": "KID",
+    "word_length": 3,
+    "steps": 3
+  },
+  {
+    "gotten_word": "SUMS",
+    "target_word": "HALF",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "DEFT",
+    "target_word": "CHAT",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "RUSE",
+    "target_word": "TENT",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "DIET",
+    "target_word": "ROBS",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "VEIL",
+    "target_word": "WIGS",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "DUCK",
+    "target_word": "FARM",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "PECK",
+    "target_word": "DUAL",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "COGS",
+    "target_word": "DAWN",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "DOWN",
+    "target_word": "LANE",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "FEEL",
+    "target_word": "BEND",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "PEGS",
+    "target_word": "GANG",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "FUSS",
+    "target_word": "LURE",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "LIME",
+    "target_word": "GASP",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "SERO",
+    "target_word": "CORD",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "HERS",
+    "target_word": "SEES",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "MOBS",
+    "target_word": "TORN",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "CABS",
+    "target_word": "AIDE",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "KEEN",
+    "target_word": "MEAT",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "TRAY",
+    "target_word": "GRIT",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "GENE",
+    "target_word": "DUST",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "PALS",
+    "target_word": "TOSS",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "PALS",
+    "target_word": "HERD",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "PICK",
+    "target_word": "PERE",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "MUTE",
+    "target_word": "WILT",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "CLIP",
+    "target_word": "WHEN",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "BEEN",
+    "target_word": "HUTS",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "PALM",
+    "target_word": "DEAD",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "RAIL",
+    "target_word": "OILY",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "LENS",
+    "target_word": "SHAN",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "YELP",
+    "target_word": "SENT",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "YEAS",
+    "target_word": "RIDE",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "LEND",
+    "target_word": "LOSE",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "LICE",
+    "target_word": "PENS",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "HEAP",
+    "target_word": "WIRE",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "KNOX",
+    "target_word": "BOOT",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "CARS",
+    "target_word": "HUME",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "PITS",
+    "target_word": "MAKE",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "BURR",
+    "target_word": "VERY",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "KLAN",
+    "target_word": "BLED",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "LINK",
+    "target_word": "NOUN",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "RUST",
+    "target_word": "COAL",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "DENY",
+    "target_word": "CAST",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "POOR",
+    "target_word": "TEAM",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "PEER",
+    "target_word": "TOLD",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "WAKE",
+    "target_word": "YORK",
+    "word_length": 4,
+    "steps": 4
+  },
+  {
+    "gotten_word": "JOVE",
+    "target_word": "LOOM",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "VEST",
+    "target_word": "YOKE",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "WAVY",
+    "target_word": "BELT",
+    "word_length": 4,
+    "steps": 6
+  },
+  {
+    "gotten_word": "PUSH",
+    "target_word": "DOZE",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "NINE",
+    "target_word": "HARP",
+    "word_length": 4,
+    "steps": 5
+  },
+  {
+    "gotten_word": "FERRY",
+    "target_word": "WAITS",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "WHINE",
+    "target_word": "STILL",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "FARES",
+    "target_word": "DUCTS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "WHALE",
+    "target_word": "HEAVE",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "VALVE",
+    "target_word": "ROGUE",
+    "word_length": 5,
+    "steps": 4
+  },
+  {
+    "gotten_word": "WATCH",
+    "target_word": "BENCH",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "FREER",
+    "target_word": "BLANK",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "WASTE",
+    "target_word": "TAPER",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "ADDER",
+    "target_word": "HIVES",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "SHORT",
+    "target_word": "QUITS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "FILMS",
+    "target_word": "WIRED",
+    "word_length": 5,
+    "steps": 4
+  },
+  {
+    "gotten_word": "SLUMP",
+    "target_word": "CRUSH",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "WILLS",
+    "target_word": "MOVED",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "SIZED",
+    "target_word": "GERMS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "FIRES",
+    "target_word": "LURID",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "PLUMB",
+    "target_word": "CROSS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "STEED",
+    "target_word": "SMITE",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "TRAPS",
+    "target_word": "CREEP",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "FILED",
+    "target_word": "TUNED",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "BADLY",
+    "target_word": "SABRE",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "LACED",
+    "target_word": "LACKS",
+    "word_length": 5,
+    "steps": 4
+  },
+  {
+    "gotten_word": "SURLY",
+    "target_word": "CASES",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "BOAST",
+    "target_word": "LOANS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "JESTS",
+    "target_word": "FEATS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "START",
+    "target_word": "SNOWS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "FATED",
+    "target_word": "SENDS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "CARRY",
+    "target_word": "WILES",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "PAVED",
+    "target_word": "SIDED",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "DREAD",
+    "target_word": "CHEEK",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "ROSES",
+    "target_word": "TERES",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "COOKS",
+    "target_word": "MANES",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "PACES",
+    "target_word": "LOVER",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "STEER",
+    "target_word": "SHOVE",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "DUCTS",
+    "target_word": "LIVES",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "GOUGE",
+    "target_word": "FORCI",
+    "word_length": 5,
+    "steps": 4
+  },
+  {
+    "gotten_word": "HATTY",
+    "target_word": "BARGE",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "STORY",
+    "target_word": "SHALT",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "EYING",
+    "target_word": "WRACK",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "STOUT",
+    "target_word": "SMART",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "BRAKE",
+    "target_word": "BLINK",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "GATES",
+    "target_word": "BOATS",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "SLUNG",
+    "target_word": "BEING",
+    "word_length": 5,
+    "steps": 4
+  },
+  {
+    "gotten_word": "CHIPS",
+    "target_word": "SHIRT",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "SHEER",
+    "target_word": "SPEND",
+    "word_length": 5,
+    "steps": 4
+  },
+  {
+    "gotten_word": "LOVER",
+    "target_word": "BIRDS",
+    "word_length": 5,
+    "steps": 7
+  },
+  {
+    "gotten_word": "WORMS",
+    "target_word": "JADED",
+    "word_length": 5,
+    "steps": 6
+  },
+  {
+    "gotten_word": "HEALS",
+    "target_word": "STEMS",
+    "word_length": 5,
+    "steps": 4
+  },
+  {
+    "gotten_word": "SWEAT",
+    "target_word": "SPEED",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "PLANT",
+    "target_word": "FLUSH",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "DOLLS",
+    "target_word": "TAPES",
+    "word_length": 5,
+    "steps": 5
+  },
+  {
+    "gotten_word": "PLACED",
+    "target_word": "FRAMED",
+    "word_length": 6,
+    "steps": 4
+  },
+  {
+    "gotten_word": "BINDER",
+    "target_word": "LOADED",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "DRIVEN",
+    "target_word": "TRAVEL",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "SHOVEL",
+    "target_word": "REARED",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "COURTS",
+    "target_word": "HOARSE",
+    "word_length": 6,
+    "steps": 4
+  },
+  {
+    "gotten_word": "BOOKED",
+    "target_word": "WAITED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "SINNER",
+    "target_word": "TILLED",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "DRIVEN",
+    "target_word": "TRACED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "DASHED",
+    "target_word": "VESTED",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "MAKING",
+    "target_word": "BOXING",
+    "word_length": 6,
+    "steps": 4
+  },
+  {
+    "gotten_word": "FISHES",
+    "target_word": "LIFTED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "REARED",
+    "target_word": "RENTED",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "BRAINS",
+    "target_word": "BRAVED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "SIPPED",
+    "target_word": "RAPPED",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "ROLLED",
+    "target_word": "YELPED",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "RAVING",
+    "target_word": "LIVING",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "SHAPED",
+    "target_word": "RENDER",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "CEASES",
+    "target_word": "ROAMED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "CINDER",
+    "target_word": "WINNER",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "CORKED",
+    "target_word": "MARKED",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "BARREL",
+    "target_word": "WINKED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "RANKER",
+    "target_word": "RENTER",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "CRATER",
+    "target_word": "PLANKS",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "TARRED",
+    "target_word": "TILLER",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "DRIVES",
+    "target_word": "TRADES",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "GULLET",
+    "target_word": "CURVES",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "BLIGHT",
+    "target_word": "WEIGHS",
+    "word_length": 6,
+    "steps": 4
+  },
+  {
+    "gotten_word": "SPORES",
+    "target_word": "HEADER",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "DARTED",
+    "target_word": "SAILED",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "CURVED",
+    "target_word": "MATTED",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "COPIES",
+    "target_word": "LOOMED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "RAISED",
+    "target_word": "RACKED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "TURNED",
+    "target_word": "BUSIER",
+    "word_length": 6,
+    "steps": 4
+  },
+  {
+    "gotten_word": "SMILED",
+    "target_word": "TESTED",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "LETTER",
+    "target_word": "PORTER",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "SOFTER",
+    "target_word": "MISTER",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "TEASED",
+    "target_word": "HEEDED",
+    "word_length": 6,
+    "steps": 4
+  },
+  {
+    "gotten_word": "TELLER",
+    "target_word": "PEAKED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "TINTED",
+    "target_word": "WELDED",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "SINNED",
+    "target_word": "WELLED",
+    "word_length": 6,
+    "steps": 7
+  },
+  {
+    "gotten_word": "HINTED",
+    "target_word": "WINNER",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "PLACES",
+    "target_word": "PLAINS",
+    "word_length": 6,
+    "steps": 4
+  },
+  {
+    "gotten_word": "PINING",
+    "target_word": "ROWING",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "BALKED",
+    "target_word": "RAISED",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "WARMER",
+    "target_word": "FORGES",
+    "word_length": 6,
+    "steps": 4
+  },
+  {
+    "gotten_word": "COARSE",
+    "target_word": "COUNTS",
+    "word_length": 6,
+    "steps": 4
+  },
+  {
+    "gotten_word": "FORCED",
+    "target_word": "WARPED",
+    "word_length": 6,
+    "steps": 6
+  },
+  {
+    "gotten_word": "FORGET",
+    "target_word": "WARMER",
+    "word_length": 6,
+    "steps": 4
+  },
+  {
+    "gotten_word": "MAPPED",
+    "target_word": "DIPPED",
+    "word_length": 6,
+    "steps": 5
+  },
+  {
+    "gotten_word": "SOURED",
+    "target_word": "SPARKS",
+    "word_length": 6,
+    "steps": 4
+  },
+  {
+    "gotten_word": "BLOWING",
+    "target_word": "SHARING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "LETTING",
+    "target_word": "TACKING",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "LOOKING",
+    "target_word": "SINGING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "BLAMING",
+    "target_word": "LEASING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "FLASHES",
+    "target_word": "SLAPPED",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "DANCERS",
+    "target_word": "BAGGERS",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "PITTING",
+    "target_word": "TEARING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "FLATTER",
+    "target_word": "CHAPTER",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "PLOTTED",
+    "target_word": "FLOATED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "FASTING",
+    "target_word": "SITTING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "WINNING",
+    "target_word": "COCKING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "CLASPED",
+    "target_word": "SLIPPER",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "STRIDES",
+    "target_word": "STROKED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "CRAMPED",
+    "target_word": "BRUSHED",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "WASTING",
+    "target_word": "PUTTING",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "TAPPING",
+    "target_word": "LISTING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "CUTTING",
+    "target_word": "PARTING",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "WINCING",
+    "target_word": "LICKING",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "SEATING",
+    "target_word": "LISPING",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "CHANGED",
+    "target_word": "CHARTER",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "LUNCHES",
+    "target_word": "HITCHED",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "CRASHED",
+    "target_word": "SLAPPED",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "SEALING",
+    "target_word": "STORING",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "FLOCKED",
+    "target_word": "BLENDED",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "DIPPING",
+    "target_word": "LASTING",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "GLEANED",
+    "target_word": "CLEAVER",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "FLUSHED",
+    "target_word": "CRUSTED",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "SIFTING",
+    "target_word": "WAFTING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "POUCHES",
+    "target_word": "COUGHED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "CHANCES",
+    "target_word": "CHARGED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "GLOWING",
+    "target_word": "SHADING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "LOOKING",
+    "target_word": "PINNING",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "DUNNING",
+    "target_word": "FANNING",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "WARRING",
+    "target_word": "MARKING",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "CARPING",
+    "target_word": "BARRING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "JARRING",
+    "target_word": "LACKING",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "HEAPING",
+    "target_word": "BUDDING",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "GROWING",
+    "target_word": "SLOPING",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "TAILING",
+    "target_word": "PETTING",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "JUTTING",
+    "target_word": "CASTING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "MOTIONS",
+    "target_word": "RATIONS",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "PEEPING",
+    "target_word": "WELLING",
+    "word_length": 7,
+    "steps": 4
+  },
+  {
+    "gotten_word": "LASTING",
+    "target_word": "TELLING",
+    "word_length": 7,
+    "steps": 6
+  },
+  {
+    "gotten_word": "HARDING",
+    "target_word": "FLAMING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "REARING",
+    "target_word": "FLAMING",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "BEDDING",
+    "target_word": "RINGING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "FLOATED",
+    "target_word": "CLOTTED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "TRAILER",
+    "target_word": "DRAINED",
+    "word_length": 7,
+    "steps": 3
+  },
+  {
+    "gotten_word": "BANKING",
+    "target_word": "CARVING",
+    "word_length": 7,
+    "steps": 5
+  },
+  {
+    "gotten_word": "LICKING",
+    "target_word": "HANGING",
+    "word_length": 7,
+    "steps": 5
   }
 ]

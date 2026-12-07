@@ -24,8 +24,9 @@ class GamingServiceImpl(GamingService):
         self.puzzle_repository = puzzle_repository
         self.game_session_repository = game_session_repository
         self.dictionary = dictionary_service
-        self.DEFAULT_TIME_LIMIT_SECONDS = 60
+        self.DEFAULT_TIME_LIMIT_SECONDS = 180
         self.HARDCORE_EXTRA_MOVES = 2
+        self.SESSION_TTL_DAYS = 7
 
 
 
@@ -62,6 +63,57 @@ class GamingServiceImpl(GamingService):
 
         return self._validate_game_session(session, guess)
 
+
+
+    @override
+    def get_session_state(self, session_id: str) -> SubmitLetterResponse:
+        session = self._get_active_session(session_id)
+        time_remaining = self._check_time_remaining(session)
+
+        if (
+                session.mode == GameMode.TIME_ATTACK
+                and time_remaining is not None
+                and time_remaining <= 0
+        ):
+            session.status = Status.TIME_UP
+            self.game_session_repository.save_game_session(session)
+            return self._response_after_every_move(
+                session, "Time's up! You ran out of time.", time_remaining=0.0
+            )
+
+        return self._response_after_every_move(
+            session,
+            f"Resumed! Transform '{session.current_word}' into"
+            f" '{session.target_word}'.",
+            time_remaining=time_remaining,
+        )
+
+
+    def _get_active_session(self, session_id: str) -> GameSession:
+        session = self.game_session_repository.get_game_session_by_id(session_id)
+        if not session:
+            raise WordLadderException(
+                message="Game session not found.",
+                status_code=status.HTTP_404_NOT_FOUND,
+            )
+
+        created_at = (
+            session.created_at.replace(tzinfo=timezone.utc)
+            if session.created_at.tzinfo is None
+            else session.created_at
+        )
+        if (datetime.now(timezone.utc) - created_at).days >= self.SESSION_TTL_DAYS:
+            raise WordLadderException(
+                message="Session expired after 7 days.",
+                status_code=status.HTTP_410_GONE,
+            )
+
+        if session.status != Status.IN_PROGRESS:
+            raise WordLadderException(
+                message=f"Game already ended with status: {session.status.value}",
+                status_code=status.HTTP_400_BAD_REQUEST,
+            )
+        return session
 
     def _validate_game_session(self, session:GameSession, guess:str)->SubmitLetterResponse:
         if session.mode == GameMode.CLASSIC:

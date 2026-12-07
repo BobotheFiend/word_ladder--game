@@ -11,3 +11,8 @@ class GamingService(ABC):
     @abstractmethod
     def submit_move(self, request: SubmitLetterRequest) -> SubmitLetterResponse:
         ...
+
+    @abstractmethod
+    def get_session_state(self,session_id:str) -> SubmitLetterResponse:
+        ...
+

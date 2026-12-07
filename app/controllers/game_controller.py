@@ -35,3 +35,15 @@ def submit_move(
         gaming_service: Annotated[GamingService, Depends(get_gaming_service)],
 ) -> SubmitLetterResponse:
     return gaming_service.submit_move(request)
+
+@router.get(
+    "/{session_id}",
+    response_model=SubmitLetterResponse,
+    status_code=status.HTTP_200_OK,
+)
+def get_game_session(
+        session_id: str,
+        gaming_service: Annotated[GamingService, Depends(get_gaming_service)],
+) -> SubmitLetterResponse:
+    return gaming_service.get_session_state(session_id)
+
